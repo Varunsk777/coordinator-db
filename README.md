@@ -1,7 +1,7 @@
 # Coordinator Integration
 
 ## Overview
-This module handles reservation requests between User Agent and Coordinator.
+This module handles connection between redis and postgre db for User Agent and Coordinator agent interaction.
 
 ## Flow
 1. User sends request
